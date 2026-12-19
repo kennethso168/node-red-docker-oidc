@@ -1,2 +1,2 @@
-FROM nodered/node-red:5.0.10@sha256:3622786c15b6f57f61bf1d0ece59d06a18b742c5c8955f588d189b6bee8dc97d
+FROM nodered/node-red:5.0.11@sha256:8fad872ddf9e2005aa2efb88b3f5f3a438065a6bf4ec50b9e946d52a2c101903
 RUN npm install passport-openidconnect
